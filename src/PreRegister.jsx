@@ -1,7 +1,7 @@
 import { useState } from 'react'
 
 const FORM_URL = 'https://nc.uni-bremen.de/index.php/apps/forms/s/QiBsjsAAc3xQJGEfa27JeQLc'
-const CONTACT_EMAIL = 'meister@uni-bremen.de'
+const CONTACT_EMAILS = ['meister@uni-bremen.de', 'mwhite@uni-bremen.de']
 
 const EXCLUSIONS = [
   'I am under 18 years of age.',
@@ -79,12 +79,17 @@ export default function PreRegister() {
             <p className="mt-2">
               For your own safety, unfortunately you cannot take part in this study. If you are
               unsure whether a point applies to you, write to us at{' '}
-              <a
-                href={`mailto:${CONTACT_EMAIL}`}
-                className="font-medium text-brand-600 underline underline-offset-4 hover:text-brand-700"
-              >
-                {CONTACT_EMAIL}
-              </a>
+              {CONTACT_EMAILS.map((email, i) => (
+                <span key={email}>
+                  {i > 0 && ' or '}
+                  <a
+                    href={`mailto:${email}`}
+                    className="font-medium text-brand-600 underline underline-offset-4 hover:text-brand-700"
+                  >
+                    {email}
+                  </a>
+                </span>
+              ))}
               .
             </p>
           </div>
