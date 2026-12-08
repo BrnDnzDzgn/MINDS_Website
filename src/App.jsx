@@ -16,7 +16,7 @@ const FACTS = [
   { value: '4', label: 'sessions' },
   { value: '~3 weeks', label: 'between sessions' },
   { value: '~40 min', label: 'per session' },
-  { value: '€82–€130', label: 'total payment' },
+  { value: '€82-€130', label: 'total payment' },
 ]
 
 const SESSION_STEPS = [
@@ -191,7 +191,7 @@ export default function App() {
 
           <section id="payment" className="rounded-2xl bg-brand-900 p-6 text-brand-50 shadow-sm sm:p-8">
             <h2 className="text-xl font-semibold text-white">Payment</h2>
-            <p className="mt-4 text-4xl font-bold text-white">€82–€130</p>
+            <p className="mt-4 text-4xl font-bold text-white">€82-€130</p>
             <p className="mt-1 text-sm text-brand-100">in total for all four sessions</p>
             <div className="mt-6 space-y-3 text-sm">
               <p>
@@ -199,7 +199,7 @@ export default function App() {
                 €10 after the second, €15 after the third and €20 after the fourth.
               </p>
               <p>
-                <strong className="text-white">Plus €8–€20 per session,</strong> based on the
+                <strong className="text-white">Plus €8-€20 per session,</strong> based on the
                 choices you make during the experiment.
               </p>
             </div>
@@ -289,8 +289,8 @@ export default function App() {
               ))}
             </ul>
             <p className="text-sm text-slate-500">
-              Researchers: Lily Meister &amp; Matthew White · Supervisor:
-              Prof. Dr. Tanja Schultz
+              Researchers: Lily Meister &amp; Matthew White
+              Supervisor: Prof. Dr. Tanja Schultz
             </p>
           </Card>
         </div>
@@ -306,7 +306,7 @@ export default function App() {
           >
             Cognitive Systems Lab (CSL)
           </a>
-          <span aria-hidden="true"> · </span>
+          <span aria-hidden="true"> - </span>
           <a
             href={UNI_URL}
             target="_blank"
